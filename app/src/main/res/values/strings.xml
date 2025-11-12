@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application#2</string>
+    <string-array name="offer_options">
+        <item>Various Installment Options</item>
+        <item>Monthly Installment</item>
+        <item>Jumia Birthday</item>
+    </string-array>
+</resources>
